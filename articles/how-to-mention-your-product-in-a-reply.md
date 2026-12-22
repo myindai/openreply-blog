@@ -3,7 +3,7 @@ title: "How to Mention Your Own Product in a Reply"
 meta_title: "How to Mention Your Own Product in a Reply"
 description: "What Reddit self promotion rules really say, plus a four-part reply structure, disclosure lines you can copy, and before-and-after examples to learn from."
 keyword: "reddit self promotion rules"
-date: "2027-01-22"
+date: "2027-01-19"
 checked: true
 ---
 

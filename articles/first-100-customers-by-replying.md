@@ -3,7 +3,7 @@ title: "Your First 100 Customers: A Reply-First Plan"
 meta_title: "Your First 100 Customers: A Reply-First Plan"
 description: "A plan for working towards your first 100 customers by answering people one at a time, with weekly steps, what to track and when to change course."
 keyword: "first 100 customers"
-date: "2027-01-02"
+date: "2027-01-01"
 checked: true
 ---
 
